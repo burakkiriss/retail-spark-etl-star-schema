@@ -1,0 +1,9 @@
+# Jupyter'in otomatik yedek klasörleri (CSV'nin ikinci kopyası dahil)
+.ipynb_checkpoints/
+
+# nano'nun bıraktığı eski yedekler
+*.save
+*.save.*
+
+# Spark'ın ürettiği Parquet çıktıları
+*.parquet
